@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="format-detection" content="telephone=no,email=no">
+<title>Hemanth Dhamodharan | AI Customer Support Engineer Candidate</title>
+<meta name="description" content="Hemanth Dhamodharan, candidate for AI Customer Support Engineer. API integrations, data pipelines, technical troubleshooting, root cause analysis, debugging, Python, SQL, FastAPI, Salesforce, Jira, ServiceNow, RAG and AI agents.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230c3a17'/%3E%3Cpath d='M9 8v16M23 8v16M9 16h14' stroke='%2391d14f' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#222;--bar:#333;--green:#83c441;--link:#33720a;--deep:#0b3315;--pale:#f1f7ea;--line:#d5dccf}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:66px}
+body{margin:0;font:400 17px/1.6 "Noto Sans",Arial,sans-serif;color:var(--ink);background:#fff}
+h1,h2,h3,p,ul,dl,dd{margin:0}
+ul{padding:0;list-style:none}
+h1,h2,h3{line-height:1.25;text-wrap:balance}
+h2{font-size:clamp(27px,3.2vw,42px);font-weight:700;color:#111;text-align:center;letter-spacing:1.5px !important}
+h3{font-size:22px;font-weight:600}
+a{color:var(--link)}
+:focus-visible{outline:3px solid #1b6fd0;outline-offset:3px}
+.wrap{width:min(1392px,100% - 48px);margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;z-index:20;background:#fff;padding:10px 18px}
+.bullets li{position:relative;padding-left:20px}
+.bullets li+li{margin-top:8px}
+.bullets li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:2px;background:var(--green)}
+
+.util{background:var(--bar);color:#fff;font-size:14px;font-weight:600}
+.util .wrap{display:flex;justify-content:space-between;gap:20px;padding-block:9px}
+.head{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
+.head .wrap{display:flex;align-items:center;gap:32px;min-height:66px}
+.brand{font-size:21px;font-weight:700;color:var(--link);text-decoration:none;white-space:nowrap}
+.head ul{display:flex;gap:clamp(16px,2.4vw,38px)}
+.head nav{margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.head li a{display:block;padding:19px 2px 16px;color:var(--ink);text-decoration:none;white-space:nowrap;border-bottom:3px solid transparent}
+.head li a:hover{border-color:var(--green)}
+
+.hero{color:#fff;background:
+linear-gradient(90deg,rgba(3,18,7,.86),rgba(3,18,7,.35) 48%,rgba(3,18,7,0) 75%),
+repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 2px,transparent 2px 118px),
+linear-gradient(90deg,#06200d 0 15%,#0d3d1a 15% 29%,#14532a 29% 36%,#2b7a3e 36% 63%,#5fa65f 63% 72%,#1f6a35 72% 86%,#0c3a19 86%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center;padding-block:64px 56px}
+.hero h1{font-size:clamp(34px,3.7vw,54px);font-weight:700}
+.hero .role{margin-top:12px;font-size:clamp(20px,1.8vw,26px);font-weight:600;color:#c5ec9b}
+.hero .intro{margin-top:20px;font-size:19px;max-width:34em}
+.btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.btn{display:inline-block;padding:9px 24px;border-radius:99px;background:var(--green);color:#152407;font-size:18px;font-weight:600;text-decoration:none}
+.btn:hover{background:#9bdc58}
+.btn.alt{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.btn.alt:hover{background:#fff;color:#152407}
+.hero :focus-visible{outline-color:#fff}
+
+.screen{background:#fff;color:var(--ink);border:14px solid #17191a;border-bottom-width:20px;border-radius:18px 18px 0 0;width:92%;margin-inline:auto}
+.screen .ask{padding:18px 24px;font-size:19px;font-weight:600;border-bottom:1px solid var(--line)}
+.desk{display:grid;grid-template-columns:200px minmax(0,1fr);min-height:290px}
+.tabs{display:flex;flex-direction:column;background:var(--pale);padding:10px 0}
+.tabs button{flex:1;font-family:inherit;font-size:16px;font-weight:500;line-height:1.3;text-align:left;padding:10px 12px 10px 20px;border:0;border-left:5px solid transparent;background:none;color:var(--ink);cursor:pointer}
+.tabs button:hover{background:#e1eed2}
+.tabs button[aria-selected=true]{background:#fff;border-color:var(--green);font-weight:700}
+.screen :focus-visible{outline-color:#1b6fd0;outline-offset:-3px}
+.pane{padding:24px}
+.pane h3{margin-bottom:14px}
+.pane .src{margin-top:18px;font-size:15px;color:#4b5247}
+.base{height:22px;background:linear-gradient(#a9b0ab,#5d645f);clip-path:polygon(0 0,100% 0,97% 100%,3% 100%);position:relative}
+.base::after{content:"";position:absolute;left:43%;width:14%;height:7px;background:#4b524d;border-radius:0 0 8px 8px}
+
+.block{padding-block:76px 0}
+.sub{max-width:44em;margin:14px auto 0;text-align:center;font-size:18px}
+.browse{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;max-width:1180px;margin:36px auto 0}
+.browse a{display:flex;flex-direction:column;align-items:center;gap:14px;padding:18px 8px;color:var(--ink);text-decoration:none;font-weight:500;text-align:center}
+.browse svg{width:min(150px,100%);height:auto}
+.browse a:hover{color:var(--link);text-decoration:underline;text-underline-offset:5px}
+
+table{width:100%;border-collapse:collapse;margin-top:36px;text-align:left}
+th,td{padding:16px 24px 16px 0;vertical-align:top;border-bottom:1px solid var(--line)}
+thead th{font-weight:700;border-bottom:3px solid var(--green);padding-block:10px}
+tbody th{font-weight:600}
+.match tbody th{width:30%}
+.match td:last-child{width:26%;color:#4b5247}
+
+.band{margin-top:76px;background:var(--deep);color:#fff;padding-block:68px}
+.band h2{color:#fff}
+.job{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:64px;margin-top:40px}
+.job>div>p{color:#c5ec9b;margin:8px 0 20px}
+.job dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 36px}
+.job dt{font-weight:700;font-size:18px;color:#c5ec9b;margin-bottom:4px}
+
+.projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:40px}
+.projects svg{display:block;width:100%;height:auto;margin-bottom:22px}
+.projects .meta{margin:4px 0 14px;color:#4b5247}
+.why{margin-top:18px;padding:16px 18px;background:var(--pale)}
+.why b{display:block;color:var(--link)}
+.tools{margin-top:16px;font-size:16px}
+svg text{font-family:"Noto Sans",Arial,sans-serif}
+
+.skills{margin-top:32px;columns:2;column-gap:64px}
+.skills div{break-inside:avoid;padding:16px 0;border-bottom:1px solid var(--line)}
+.skills dt{font-weight:700}
+
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:36px}
+.edu>div{padding:28px;background:var(--pale)}
+.edu p{margin-top:6px}
+.notes{margin-top:24px;border:2px solid var(--green);padding:28px}
+.notes h3{margin-bottom:16px}
+.notes ul{display:grid;grid-template-columns:1fr 1fr;gap:20px 48px}
+.notes b{display:block}
+.certs{margin-top:32px}
+.certs li{display:grid;grid-template-columns:130px minmax(0,1fr) minmax(0,1.3fr);gap:24px;padding:16px 0;border-bottom:1px solid var(--line)}
+.certs b{font-weight:600}
+
+.please{max-width:900px;margin:22px auto 0;padding:16px 24px;background:var(--pale);border-left:6px solid var(--green)}
+.courses th[colspan]{padding:34px 0 10px;border-bottom:3px solid var(--green);font-size:20px;font-weight:700}
+.courses td,.courses tbody th{padding-block:12px}
+.courses tbody th{width:32%}
+.courses td:nth-child(2){width:29%}
+.on{display:inline-block;margin-left:8px;padding:1px 9px;border-radius:99px;background:#dcefc7;color:#24500a;font-size:13px;font-weight:600;white-space:nowrap}
+
+footer{margin-top:84px;background:var(--bar);color:#fff;padding-block:44px}
+footer h2{color:#fff;text-align:left;font-size:27px}
+footer p{margin-top:10px;max-width:62em}
+footer .fine{font-size:14px;color:#d6d6d6;margin-top:22px}
+
+@media(max-width:1080px){
+.hero{background:repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 2px,transparent 2px 118px),linear-gradient(90deg,#06200d 0 22%,#0d3d1a 22% 48%,#14532a 48% 80%,#0c3a19 80%)}
+.hero .wrap,.job{grid-template-columns:minmax(0,1fr);gap:40px}
+.screen{width:96%}
+.projects{grid-template-columns:minmax(0,1fr);gap:56px}
+.projects svg{max-width:560px}
+.head .wrap{flex-direction:column;align-items:flex-start;gap:0;padding-top:12px}
+.head nav{margin:0;width:100%}
+.head li a{padding:8px 2px}
+html{scroll-padding-top:84px}
+}
+@media(max-width:700px){
+.wrap{width:calc(100% - 36px)}
+.util .wrap{flex-direction:column;gap:0}
+.hero .wrap{padding-block:40px}
+.desk{grid-template-columns:minmax(0,1fr)}
+.tabs{flex-direction:row;flex-wrap:wrap;gap:6px;padding:12px}
+.tabs button{flex:none;padding:7px 13px;border:1px solid var(--line);border-radius:99px;background:#fff;font-size:15px}
+.tabs button[aria-selected=true]{background:var(--green);border-color:var(--green)}
+.screen{width:100%;border-width:9px 9px 14px}
+.pane{padding:20px;min-height:260px}
+.browse{grid-template-columns:repeat(2,1fr)}
+.browse svg{width:110px}
+.edu,.notes ul,.job dl{grid-template-columns:minmax(0,1fr)}
+.skills{columns:1}
+.block{padding-top:60px}
+thead{position:absolute;left:-9999px}
+table,tbody,tr,th,td{display:block}
+.match tbody th,.match td,.match td:last-child,.courses tbody th,.courses td,.courses td:nth-child(2){width:auto;padding:0;border:0}
+tbody tr{padding:16px 0;border-bottom:1px solid var(--line)}
+tbody tr:has([colspan]){padding-bottom:0;border:0}
+.courses tbody th[colspan]{padding:24px 0 8px;border-bottom:3px solid var(--green)}
+.match td,.courses td{margin-top:4px}
+.certs li{grid-template-columns:minmax(0,1fr);gap:2px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{
+.head,.tabs,.btns,.browse,.projects svg,#browse{display:none}
+.hero,.band{background:none;color:#000}
+.hero .role,.band h2,.job dt,.job>div>p,footer,footer h2,footer .fine{color:#000}
+.hero .wrap,.job,.desk{display:block}
+.pane[hidden]{display:block}
+.block{padding-top:24px}
+body{font-size:12px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#match">Skip to job match</a>
+<div class="util"><div class="wrap"><span>Candidate for AI Customer Support Engineer</span><span>Fort Worth, Texas</span></div></div>
+<header class="head"><div class="wrap">
+<a class="brand" href="#top">Hemanth Dhamodharan</a>
+<nav aria-label="Main"><ul>
+<li><a href="#match">Job Match</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#certifications">Certifications</a></li>
+<li><a href="#courses">Coursework</a></li>
+</ul></nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<div>
+<h1>Hemanth Dhamodharan</h1>
+<p class="role">AI Customer Support Engineer candidate</p>
+<p class="intro">I build API integrations, trace problems to their root cause, and explain the fix in plain language. My AI engineering internship and three AI and automation projects cover the systems your customers need help with.</p>
+<div class="btns"><a class="btn" href="#match">See my job match</a><a class="btn alt" href="#notes">Read application notes</a></div>
+</div>
+<div class="laptop">
+<div class="screen">
+<p class="ask" id="ask">What does your customer need help with?</p>
+<div class="desk">
+<div class="tabs" role="tablist" aria-labelledby="ask" aria-orientation="vertical">
+<button type="button" role="tab" id="t1" aria-controls="p1" aria-selected="true">API integration</button>
+<button type="button" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Data pipeline</button>
+<button type="button" role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">AI answers</button>
+<button type="button" role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1">Software defect</button>
+<button type="button" role="tab" id="t5" aria-controls="p5" aria-selected="false" tabindex="-1">Sensitive issue</button>
+</div>
+<div>
+<div class="pane" role="tabpanel" id="p1" aria-labelledby="t1"><h3>I built nine external data integrations</h3><ul class="bullets"><li>Connected outside data to enterprise search platforms</li><li>Used Python, FastAPI, TypeScript and React</li></ul><p class="src">From my AI engineering internship</p></div>
+<div class="pane" role="tabpanel" id="p2" aria-labelledby="t2"><h3>I built live synchronization pipelines</h3><ul class="bullets"><li>Worked with SQLAlchemy and PostgreSQL</li><li>Ran database queries to find root causes</li></ul><p class="src">From my AI engineering internship</p></div>
+<div class="pane" role="tabpanel" id="p3" aria-labelledby="t3"><h3>I built assistants that cite their sources</h3><ul class="bullets"><li>Used RAG and hybrid search to find the right policy text</li><li>Added guardrails, reviewers and 164 automated tests</li></ul><p class="src">From PeopleDesk AI and Compliance Copilot</p></div>
+<div class="pane" role="tabpanel" id="p4" aria-labelledby="t4"><h3>I automated testing and defect filing</h3><ul class="bullets"><li>Sent defects and incidents to Jira and ServiceNow</li><li>Tested with pytest and Playwright at work</li></ul><p class="src">From QualityOps Hub and my internship</p></div>
+<div class="pane" role="tabpanel" id="p5" aria-labelledby="t5"><h3>I route sensitive issues to a person</h3><ul class="bullets"><li>Used Salesforce Apex to open high priority cases</li><li>Redacted personal data automatically</li></ul><p class="src">From PeopleDesk AI</p></div>
+</div>
+</div>
+</div>
+<div class="base"></div>
+</div>
+</div></div>
+
+<div class="wrap">
+<section class="block" id="browse">
+<h2>Browse My Qualifications</h2>
+<div class="browse">
+<a href="#experience"><svg viewBox="0 0 160 110" aria-hidden="true"><rect x="30" y="12" width="100" height="68" rx="5" fill="#1d2320"/><rect x="35" y="17" width="90" height="58" fill="#0f4a20"/><path d="M35 62l24-22 18 13 26-25 22 18v29H35z" fill="#83c441"/><path d="M12 82h136l-10 12H22z" fill="#8b948e"/><path d="M66 82h28l-3 5H69z" fill="#59615c"/></svg>Work Experience</a>
+<a href="#projects"><svg viewBox="0 0 160 110" aria-hidden="true"><rect x="12" y="8" width="136" height="74" rx="4" fill="#1d2320"/><rect x="17" y="13" width="126" height="64" fill="#0b3315"/><path d="M36 45h30M94 45h30M80 45v0" stroke="#fff" stroke-width="3"/><circle cx="34" cy="45" r="9" fill="#83c441"/><circle cx="80" cy="45" r="14" fill="#fff"/><circle cx="126" cy="45" r="9" fill="#83c441"/><path d="M76 82h8v13h-8z" fill="#59615c"/><path d="M44 102l36-9 36 9" stroke="#59615c" stroke-width="5" fill="none"/></svg>Projects</a>
+<a href="#skills"><svg viewBox="0 0 160 110" aria-hidden="true"><path d="M8 24v74" stroke="#8b948e" stroke-width="6"/><rect x="14" y="26" width="138" height="58" rx="6" fill="#1d2320"/><path d="M28 84h54v10H28z" fill="#c69a3a"/><g fill="none" stroke="#83c441" stroke-width="4"><circle cx="50" cy="55" r="21"/><circle cx="113" cy="55" r="21"/></g><g stroke="#8b948e" stroke-width="5"><path d="M50 40v30M35 55h30M39 44l22 22M61 44L39 66M113 40v30M98 55h30M102 44l22 22M124 44l-22 22"/></g><g fill="#1d2320"><circle cx="50" cy="55" r="7"/><circle cx="113" cy="55" r="7"/></g></svg>Core Skills</a>
+<a href="#education"><svg viewBox="0 0 160 110" aria-hidden="true"><path d="M34 40v30c0 14 92 14 92 0V40z" fill="#0f4a20"/><path d="M80 14L8 42l72 28 72-28z" fill="#1d2320"/><path d="M80 42l52 10v26" fill="none" stroke="#83c441" stroke-width="4"/><path d="M126 78h12l3 18h-18z" fill="#83c441"/></svg>Education</a>
+<a href="#courses"><svg viewBox="0 0 160 110" aria-hidden="true"><path d="M80 24C60 12 34 12 12 17v72c22-5 48-5 68 7 20-12 46-12 68-7V17c-22-5-48-5-68 7z" fill="#1d2320"/><path d="M75 30C59 21 38 20 20 23v57c18-3 39-2 55 6zM85 30c16-9 37-10 55-7v57c-18-3-39-2-55 6z" fill="#f1f7ea"/><path d="M29 36c12-1 24 0 36 4M29 50c12-1 24 0 36 4M29 64c12-1 24 0 36 4M131 36c-12-1-24 0-36 4M131 50c-12-1-24 0-36 4M131 64c-12-1-24 0-36 4" fill="none" stroke="#5da02a" stroke-width="4"/></svg>Coursework</a>
+</div>
+</section>
+
+<section class="block" id="match">
+<h2>How I Match the Job</h2>
+<table class="match">
+<thead><tr><th scope="col">What the job needs</th><th scope="col">What I have done</th><th scope="col">Where</th></tr></thead>
+<tbody>
+<tr><th scope="row">Troubleshoot APIs, data pipelines and integrations</th><td>Developed nine external data integrations and live synchronization pipelines with Python, FastAPI and PostgreSQL.</td><td>D2R AI Labs internship</td></tr>
+<tr><th scope="row">Root cause analysis and debugging</th><td>Ran database queries for root cause analysis and used pytest and Playwright to catch errors.</td><td>D2R AI Labs internship</td></tr>
+<tr><th scope="row">AI enabled products</th><td>Built a RAG assistant and a multi agent assistant that answer with cited sources.</td><td>PeopleDesk AI, Compliance Copilot</td></tr>
+<tr><th scope="row">Technical configuration and custom workflows</th><td>Configured LangGraph, LangChain, LlamaIndex, AutoGen, MCP and A2A integrations.</td><td>Compliance Copilot</td></tr>
+<tr><th scope="row">Issue escalation</th><td>Routed sensitive complaints into high priority Salesforce cases for human review.</td><td>PeopleDesk AI</td></tr>
+<tr><th scope="row">Reporting recurring issues to Engineering</th><td>Filed defects and incidents in Jira and ServiceNow automatically to speed fixes.</td><td>QualityOps Hub</td></tr>
+<tr><th scope="row">Distributed systems and application performance</th><td>Studied distributed systems in Java and MySQL. Automated testing with NeoLoad, a performance testing tool.</td><td>Enterprise Programming, QualityOps Hub</td></tr>
+<tr><th scope="row">Technical documentation</th><td>Practiced structured technical documentation, workflow mapping and system specification design.</td><td>Datacom job simulation</td></tr>
+<tr><th scope="row">Clear communication with any audience</th><td>Turned support data into simple charts for HR managers and communicated clearly with stakeholders at work.</td><td>PeopleDesk AI, D2R AI Labs internship</td></tr>
+<tr><th scope="row">Cloud and enterprise software</th><td>Technical skills include Azure, Google Cloud, Snowflake, Databricks, Salesforce and SQL Server.</td><td>Technical skills</td></tr>
+<tr><th scope="row">Related technical degree</th><td>Bachelor's degree in Business Computer Information Systems. Master's degree in Business Analytics and Artificial Intelligence in progress.</td><td>University of North Texas, UT Dallas</td></tr>
+</tbody>
+</table>
+</section>
+</div>
+
+<section class="band" id="experience"><div class="wrap">
+<h2>Work Experience</h2>
+<div class="job">
+<div>
+<h3>AI Engineering Intern (Remote)</h3>
+<p>D2R AI Labs Private Limited<br>June 2026 to October 2026</p>
+<ul class="bullets">
+<li>Developed nine external data integrations and live synchronization pipelines with Python, FastAPI, SQLAlchemy, TypeScript, React and PostgreSQL to optimize enterprise search platforms.</li>
+<li>Drove automated testing with pytest and Playwright, ran database queries for root cause analysis and managed version control with Git daily.</li>
+<li>Applied agentic AI workflows with Claude Code, security judgment and clear communication to deliver secure enterprise software.</li>
+</ul>
+</div>
+<div>
+<h3 style="margin-bottom:22px">Why it makes me a strong fit for this job</h3>
+<dl>
+<div><dt>API integrations</dt><dd>I have built integrations, so I can guide a customer through setting one up.</dd></div>
+<div><dt>Data pipelines</dt><dd>I know how live data moves between systems and where to look when it stops.</dd></div>
+<div><dt>Troubleshooting</dt><dd>I used tests and database queries to get from a symptom to its cause.</dd></div>
+<div><dt>AI products</dt><dd>I used AI agents in daily work, so I understand what they do well and what needs checking.</dd></div>
+<div><dt>Security</dt><dd>I applied security judgment to software that enterprises rely on.</dd></div>
+<div><dt>Communication</dt><dd>I worked remotely and kept stakeholders clear on the work.</dd></div>
+</dl>
+</div>
+</div>
+</div></section>
+
+<div class="wrap">
+<section class="block" id="projects">
+<h2>Project Experience</h2>
+<div class="projects">
+<article>
+<svg viewBox="0 0 448 252" role="img" aria-label="Diagram: an automated test sends a defect to Jira and an incident to ServiceNow"><rect width="448" height="252" fill="#0b3315"/><path d="M150 126h54M204 126V72h58M204 126v54h58" fill="none" stroke="#83c441" stroke-width="4"/><rect x="28" y="82" width="124" height="88" rx="8" fill="#fff"/><path d="M48 108l7 7 13-14M48 138l7 7 13-14" fill="none" stroke="#33720a" stroke-width="5"/><path d="M82 109h48M82 139h48" stroke="#aeb8a8" stroke-width="7"/><rect x="262" y="38" width="158" height="68" rx="8" fill="#83c441"/><rect x="262" y="146" width="158" height="68" rx="8" fill="#c5ec9b"/><g font-weight="700" font-size="19" fill="#152407"><text x="280" y="68">Jira</text><text x="280" y="176">ServiceNow</text></g><g font-size="15" fill="#152407"><text x="280" y="90">Defect filed</text><text x="280" y="198">Incident filed</text></g></svg>
+<h3>Automated Release Quality Pipeline</h3>
+<p class="meta">QualityOps Hub, Fall 2026</p>
+<ul class="bullets"><li>Automated healthcare, finance and tech testing with TestComplete, NeoLoad and GenRocket style privacy safe data.</li><li>Integrated Jira and ServiceNow to file defects and incidents automatically, which speeds fixes and supports audit compliance.</li></ul>
+<div class="why"><b>Relevance to this job</b>Support teams depend on clear tickets, fast incident handling and proof that a fix works.</div>
+<p class="tools"><b>Tools:</b> Python, VS Code, PowerShell, Bash, Git, GitHub Actions</p>
+</article>
+<article>
+<svg viewBox="0 0 448 252" role="img" aria-label="Diagram: an employee question gets an answer with a cited policy source, and a sensitive issue goes to a person"><rect width="448" height="252" fill="#2b7a3e"/><path d="M28 30h196a10 10 0 0 1 10 10v32a10 10 0 0 1 -10 10H56l-18 16V82H28a10 10 0 0 1 -10 -10V40a10 10 0 0 1 10 -10z" fill="#c5ec9b"/><path d="M190 100h226a10 10 0 0 1 10 10v56a10 10 0 0 1 -10 10h-6v16l-18 -16H190a10 10 0 0 1 -10 -10v-56a10 10 0 0 1 10 -10z" fill="#fff"/><g font-size="17" fill="#152407"><text x="36" y="62">Policy question</text><text x="198" y="130" font-weight="700">Answer with a citation</text><text x="198" y="156" font-size="15">Source: company policy</text></g><circle cx="42" cy="200" r="11" fill="#c5ec9b"/><path d="M22 232c0-27 40-27 40 0z" fill="#c5ec9b"/><text x="76" y="222" font-size="16" font-weight="600" fill="#fff">Sensitive issues go to a person</text></svg>
+<h3>GenAI HR Service Desk Copilot</h3>
+<p class="meta">PeopleDesk AI, Summer 2025</p>
+<ul class="bullets"><li>Built a RAG pipeline that answers finance, technology, healthcare and agriculture policy questions with citations.</li><li>Added hybrid search, PII redaction and APIs.</li><li>Charted escalation trends and ticket deflection rates for HR managers.</li><li>Used Salesforce Apex to send sensitive complaints to human review.</li></ul>
+<div class="why"><b>Relevance to this job</b>This is AI enabled support: answer common questions, measure results and escalate what needs a person.</div>
+<p class="tools"><b>Tools:</b> Python, FastAPI, NumPy, pandas, pytest, Ollama, Streamlit, Salesforce Apex, PowerShell, Bash, Git</p>
+</article>
+<article>
+<svg viewBox="0 0 448 252" role="img" aria-label="Diagram: retrieval, reviewer and guardrail agents work together to produce one cited answer"><rect width="448" height="252" fill="#dcebcb"/><g stroke="#0b3315" stroke-width="4"><path d="M96 62L224 126M96 190L224 126M224 126h126"/></g><g fill="#0b3315"><circle cx="92" cy="60" r="46"/><circle cx="92" cy="192" r="46"/></g><circle cx="224" cy="126" r="52" fill="#83c441"/><rect x="308" y="82" width="116" height="88" rx="8" fill="#fff"/><g font-size="15" font-weight="600" text-anchor="middle"><g fill="#fff"><text x="92" y="65">Retrieval</text><text x="92" y="197">Reviewers</text></g><g fill="#152407"><text x="224" y="131">Guardrails</text><text x="366" y="122">Cited</text><text x="366" y="142">answer</text></g></g></svg>
+<h3>Enterprise AI Compliance and Risk Intelligence Platform</h3>
+<p class="meta">Compliance Copilot, Fall 2024</p>
+<ul class="bullets"><li>Engineered a multi agent assistant that answers regulatory questions with cited sources and redacts sensitive data.</li><li>Configured hybrid retrieval, AutoGen reviewers, NLP guardrails, memory, LLM inference and MCP and A2A integrations.</li><li>Used 15 original policy documents and 164 automated tests.</li></ul>
+<div class="why"><b>Relevance to this job</b>Knowing how the parts of an AI product connect helps me find which one is failing.</div>
+<p class="tools"><b>Tools:</b> Python, LangGraph, LangChain, LlamaIndex, AutoGen, PowerShell, Bash, VS Code, Git</p>
+</article>
+</div>
+</section>
+
+<section class="block" id="skills">
+<h2>Core Skills</h2>
+<dl class="skills">
+<div><dt>Technical support</dt><dd>Technical troubleshooting, debugging, root cause analysis, problem solving, issue escalation, technical documentation</dd></div>
+<div><dt>APIs and integrations</dt><dd>API integration, enterprise software integration, data synchronization, FastAPI, MCP, A2A, Jira, ServiceNow, Salesforce</dd></div>
+<div><dt>Artificial intelligence</dt><dd>Generative AI, LLM, RAG, AI agents, LangChain, LangGraph, LlamaIndex, AutoGen, Ollama, prompt engineering, Claude Code</dd></div>
+<div><dt>Data pipelines and databases</dt><dd>SQL, PostgreSQL, MySQL, Microsoft SQL Server, SQLAlchemy, Snowflake, Databricks, pandas, NumPy</dd></div>
+<div><dt>Languages</dt><dd>Python, SQL, Java, JavaScript, TypeScript, C#, C++, C, COBOL, PowerShell, HTML, CSS</dd></div>
+<div><dt>Cloud and platforms</dt><dd>Azure, Google Cloud, Linux, Microsoft Office Suite, Visio</dd></div>
+<div><dt>Testing and automation</dt><dd>pytest, Playwright, TestComplete, NeoLoad, GitHub Actions, CI, Bash, Git</dd></div>
+<div><dt>Reporting and collaboration</dt><dd>Excel, Power BI, Tableau, Streamlit, React, Jupyter Notebook, PowerPoint, Word, Outlook, Access, SharePoint, PuTTY, WinSCP</dd></div>
+</dl>
+</section>
+
+<section class="block" id="education">
+<h2>Education</h2>
+<div class="edu">
+<div><h3>Master of Science in Business Analytics and Artificial Intelligence</h3><p>The University of Texas at Dallas, Richardson, TX</p><p>In progress, expected graduation May 2028</p></div>
+<div><h3>Bachelor of Science in Business Computer Information Systems</h3><p>University of North Texas, Denton, TX</p><p>Awarded May 2026, GPA 3.2</p></div>
+</div>
+<div class="notes" id="notes">
+<h3>Notes about my online application</h3>
+<ul>
+<li><b>My actual bachelor's degree is Business Computer Information Systems (BCIS).</b>I chose Information Systems because there was no option for BCIS.</li>
+<li><b>My actual master's degree is Business Analytics and Artificial Intelligence.</b>I chose Business because there was no option for Business Analytics and Artificial Intelligence.</li>
+</ul>
+</div>
+</section>
+
+<section class="block" id="certifications">
+<h2>Certifications</h2>
+<ul class="certs">
+<li><span>Spring 2026</span><b>Datacom Automation AI Accelerator: From Co pilot to Autonomous Agent Job Simulation</b><span>AI assisted troubleshooting, AI workflow automation, workflow mapping, technical documentation, business process analysis, prompt engineering, system specification design, Python</span></li>
+<li><span>Spring 2025</span><b>Boston Consulting Group Data Science Job Simulation</b><span>Business understanding, hypothesis development, data analysis, data visualization, mathematical modeling, model assessment, information synthesis, Python</span></li>
+<li><span>Spring 2025</span><b>Quantium Data Analytics Job Simulation</b><span>Data cleaning, data validation, data visualization, statistical analysis, A/B testing, transactional integrity, patient segmentation, Python, R</span></li>
+<li><span>Fall 2024</span><b>IBM Z Xplore Advanced Badge</b><span>z/OS administration and operations, JCL, data set management, Unix, Zowe, Node.js, COBOL, REXX</span></li>
+<li><span>Spring 2024</span><b>Microsoft Office Specialist: Excel Associate (Excel 2019)</b><span>Excel</span></li>
+</ul>
+</section>
+
+<section class="block" id="courses">
+<h2>Relevant Coursework</h2>
+<p class="sub">26 University of North Texas courses, matched to the skills in this job.</p>
+<p class="please"><b>Please note:</b> The majority of the courses listed below are not on my resume due to space constraints, but they are verifiable via my LinkedIn profile.</p>
+<table class="courses">
+<thead><tr><th scope="col">Course</th><th scope="col">Core skills and tools</th><th scope="col">How it helps in this job</th></tr></thead>
+<tbody>
+<tr><th colspan="3" scope="colgroup">Software and Debugging</th></tr>
+<tr><th scope="row">Enterprise Programming <span class="on">On resume</span></th><td>Java, MySQL, Distributed Systems</td><td>Understand enterprise applications and database services</td></tr>
+<tr><th scope="row">Computer Science I <span class="on">On resume</span></th><td>Algorithms, Problem Solving</td><td>Break a complex issue into steps</td></tr>
+<tr><th scope="row">Computer Science II <span class="on">On resume</span></th><td>Software Design, Object Orientation</td><td>Read and reason about customer code</td></tr>
+<tr><th scope="row">Object Oriented Programming for Business</th><td>Java, Inheritance</td><td>Follow how business applications are built</td></tr>
+<tr><th scope="row">Web Based Information Technologies <span class="on">On resume</span></th><td>Web Systems, Authentication, Encryption</td><td>Support web applications and secure access</td></tr>
+<tr><th scope="row">Mainframe Concepts</th><td>COBOL, JCL, Data Validation</td><td>Test and document business programs</td></tr>
+<tr><th scope="row">Advanced Mainframe Concepts</th><td>Debugging, File Processing</td><td>Debug larger enterprise programs</td></tr>
+</tbody>
+<tbody>
+<tr><th colspan="3" scope="colgroup">Data Pipelines and Analysis</th></tr>
+<tr><th scope="row">Introduction to Database Applications <span class="on">On resume</span></th><td>Data Modeling, DBMS</td><td>Query data to find the cause of an issue</td></tr>
+<tr><th scope="row">Data Analysis with Spreadsheets</th><td>Excel, Data Visualization</td><td>Spot trends in recurring issues</td></tr>
+<tr><th scope="row">Business Statistics with Spreadsheets</th><td>Regression, Correlation</td><td>Test whether a suspected cause fits the data</td></tr>
+</tbody>
+<tbody>
+<tr><th colspan="3" scope="colgroup">Systems, Networks and Security</th></tr>
+<tr><th scope="row">Business Data Communications and Networking <span class="on">On resume</span></th><td>Networking, Network Architecture</td><td>Tell a network issue from an application issue</td></tr>
+<tr><th scope="row">Analysis of Business Information Systems <span class="on">On resume</span></th><td>Systems Analysis, Documentation</td><td>Gather needs and document solutions</td></tr>
+<tr><th scope="row">Information Technology Management <span class="on">On resume</span></th><td>Systems Operations, IT Governance</td><td>Understand how customer IT teams operate</td></tr>
+<tr><th scope="row">Fundamentals of Information Technology Security <span class="on">On resume</span></th><td>Application Security, Data Privacy</td><td>Protect customer data while troubleshooting</td></tr>
+<tr><th scope="row">Administration and Policy in Information Security</th><td>Disaster Recovery, Continuity Planning</td><td>Support sound recovery plans</td></tr>
+<tr><th scope="row">Basic Information Systems</th><td>Decision Support, Business Systems</td><td>Connect technology to a business problem</td></tr>
+<tr><th scope="row">Introduction to Computers in Business</th><td>Computer Hardware, Programming Basics</td><td>Know the basic components behind each system</td></tr>
+</tbody>
+<tbody>
+<tr><th colspan="3" scope="colgroup">Customers, Communication and Business</th></tr>
+<tr><th scope="row">Organizational Behavior</th><td>Communication, Leadership</td><td>Work well with customers and cross functional teams</td></tr>
+<tr><th scope="row">Foundations of Marketing Practice</th><td>Customer Needs, Product Management</td><td>Turn customer feedback into useful product input</td></tr>
+<tr><th scope="row">Strategic Management</th><td>Business Strategy, Problem Solving</td><td>Discuss solutions with senior audiences</td></tr>
+<tr><th scope="row">Legal and Ethical Environment of Business</th><td>Contracts, Business Ethics</td><td>Respect customer agreements and regulations</td></tr>
+<tr><th scope="row">Finance</th><td>Financial Analysis, Decision Making</td><td>Understand the value of a technical investment</td></tr>
+<tr><th scope="row">Accounting Principles I (Financial Accounting)</th><td>Financial Statements, Cash Flow</td><td>Understand the data in finance applications</td></tr>
+<tr><th scope="row">Accounting Principles II (Managerial Accounting)</th><td>Cost Analysis, Budgeting</td><td>Weigh the cost of different fixes</td></tr>
+<tr><th scope="row">Principles of Microeconomics</th><td>Market Analysis, Economic Analysis</td><td>Understand how customer businesses make choices</td></tr>
+<tr><th scope="row">Principles of Macroeconomics</th><td>Economic Trends, Monetary Policy</td><td>See the wider conditions customers work in</td></tr>
+</tbody>
+</table>
+</section>
+</div>
+</main>
+
+<footer><div class="wrap">
+<h2>Thank You for Your Time</h2>
+<p>I would welcome the chance to talk about the AI Customer Support Engineer position. My contact details are on my resume and application.</p>
+<p class="fine">This is a personal portfolio made for my job application. It is not affiliated with or endorsed by Acer.</p>
+</div></footer>
+<script>
+(function(){
+var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+function pick(t,focus){
+tabs.forEach(function(b){
+var on=b===t;
+b.setAttribute('aria-selected',on);
+b.tabIndex=on?0:-1;
+document.getElementById(b.getAttribute('aria-controls')).hidden=!on;
+});
+if(focus)t.focus();
+}
+tabs.forEach(function(b,i){
+b.addEventListener('click',function(){pick(b)});
+b.addEventListener('keydown',function(e){
+var n={ArrowDown:i+1,ArrowRight:i+1,ArrowUp:i-1,ArrowLeft:i-1,Home:0,End:tabs.length-1}[e.key];
+if(n===undefined)return;
+e.preventDefault();
+pick(tabs[(n+tabs.length)%tabs.length],true);
+});
+});
+pick(tabs[0]);
+})();
+</script>
+</body>
+</html>
